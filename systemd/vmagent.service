@@ -1,0 +1,27 @@
+[Unit]
+Description=VM Agent - System Metrics Collector
+Documentation=https://github.com/yourusername/vmagent
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/vmagent /etc/vmagent/config.yaml
+Restart=on-failure
+RestartSec=5
+User=root
+Group=root
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/etc/vmagent
+
+# Logging
+StandardOutput=null
+StandardError=journal
+SyslogIdentifier=vmagent
+
+[Install]
+WantedBy=multi-user.target

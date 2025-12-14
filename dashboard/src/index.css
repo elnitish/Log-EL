@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-dark-700 font-mono antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-dark-100 border border-dark-200 rounded-lg shadow-lg;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-xl hover:shadow-purple-900/20 hover:border-purple-700/50;
+  }
+
+  .gradient-bg {
+    @apply bg-gradient-to-br from-black via-purple-950 to-primary-900;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-500 via-purple-500 to-primary-600 bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-gradient-to-r from-primary-600 to-purple-600 text-white rounded-lg font-semibold hover:from-primary-700 hover:to-purple-700 transition-all duration-300 shadow-lg shadow-purple-900/50 hover:shadow-xl hover:shadow-purple-900/70;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 bg-dark-100 border border-dark-200 rounded-lg focus:outline-none focus:border-purple-600 focus:ring-2 focus:ring-purple-600/20 transition-all duration-300 text-dark-700;
+  }
+
+  .stat-card {
+    @apply card card-hover p-4;
+  }
+
+  .metric-value {
+    @apply text-2xl font-bold gradient-text;
+  }
+
+  .metric-label {
+    @apply text-sm text-dark-400 uppercase tracking-wide;
+  }
+}
+
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-purple-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-purple-600;
+}
+
+/* Smooth transitions */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Chart animations */
+.recharts-surface {
+  @apply transition-all duration-500;
+}

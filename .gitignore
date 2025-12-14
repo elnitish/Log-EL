@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+*.o
+*.out
+
+# Node.js
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env
+
+# Dependencies
+dashboard/npm-debug.log*
+dashboard/yarn-debug.log*
+dashboard/yarn-error.log*
+
+# Configuration and Secrets
+etc/vmagent/token
+etc/vmagent/config.yaml
+# Keep example configs
+!config/*.example
+!nginx.conf.example
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log

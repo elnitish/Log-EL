@@ -1,0 +1,23 @@
+[Unit]
+Description=Logel Dashboard API
+After=network.target vmagent.service
+Requires=vmagent.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/ipfs/logel/dashboard
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=10
+
+# Security
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/home/ipfs/logel/dashboard
+
+[Install]
+WantedBy=multi-user.target

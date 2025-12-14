@@ -1,0 +1,6 @@
+bind_address: "127.0.0.1"
+port: 9357
+token_file: "/etc/vmagent/token"
+sample_interval_sec: 5
+history_size: 12
+top_processes: 20
