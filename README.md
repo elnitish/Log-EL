@@ -1,4 +1,4 @@
-# VM Agent v1.0
+# Log-EL v1.0
 
 Production-grade C-based VM metrics agent that collects and serves Linux system metrics via HTTP API.
 
