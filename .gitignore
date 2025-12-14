@@ -28,3 +28,16 @@ etc/vmagent/config.yaml
 
 # Logs
 *.log
+
+# Dev / AI / Redundant Artifacts
+BUILD_VERIFICATION.md
+DEPLOYMENT.md
+REPOSITORY_SUMMARY.md
+SETUP.md
+nginx-ipfs-receiver-updated.conf
+dashboard/ACCESS.md
+dashboard/DASHBOARD_README.md
+dashboard/QUICKSTART.md
+dashboard/.env.save
+dashboard/nginx-ipfs-receiver.conf
+dashboard/setup.sh
